@@ -6,6 +6,11 @@
         private List<Member> _members = new List<Member>();
         private List<Loan> _loans = new List<Loan>();
 
+        public List<Book> GetAllBooks()
+        {
+            return _books;
+        }
+
         public void AddBook(Book book)
         {
             _books.Add(book);
